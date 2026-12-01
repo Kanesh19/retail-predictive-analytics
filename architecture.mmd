@@ -1,0 +1,13 @@
+flowchart TD
+    A[CSV / SQL Tables] --> B[Schema & Data Quality Checks]
+    B --> C[Feature Engineering]
+    C --> D[Sales Forecast: Seasonal Baseline vs Random Forest]
+    C --> E[Churn: Logistic Regression vs Random Forest]
+    C --> F[Anomaly Detection: Isolation Forest]
+    D --> G[Versioned Model Artifacts]
+    E --> G
+    F --> G
+    G --> H[FastAPI v1 Endpoints]
+    H --> I[SQLite Prediction Events]
+    H --> J[Streamlit Dashboard]
+    H --> K[Monitoring & Evaluation Reports]

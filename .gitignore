@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+*.py[cod]
+models/*.joblib
+models/*.json
+reports/*.csv
+reports/*.json
+reports/*.md
+retail_predictions.db
+.DS_Store
+# Local environment and generated datasets
+env/
+data/
+# Generated Python package metadata
+*.egg-info/
